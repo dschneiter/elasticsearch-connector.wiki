@@ -4,7 +4,7 @@ The **Elasticsearch Connector** is based on the [google-sheets-add-on](https://g
 
 This page is meant to guide you through the configuration of the Elasticsearch Connector.
 
-### 0. Create an Elasticsearch cluster
+### 0. Create an Elasticsearch Cluster
 If you already have an external Elasticsearch cluster that you want to use, you can skip to the next section. This entire add-on assumes that you want to push data from your current spreadsheet into an Elasticsearch cluster. If you need a cluster, the easiest way to get one with a free trial is from [Elastic](https://www.elastic.co/cloud). All you need is an email address to get started. This add on will work with any externally accessible Elasticsearch cluster.
 
 ### 1. Testing your Connection
