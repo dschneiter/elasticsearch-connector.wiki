@@ -1,6 +1,6 @@
 The **Elasticsearch Connector** - Add-On is based on the [google-sheets-add-on](https://github.com/elastic/google-sheets-add-on) from Russell Savage. Primary motivation for the Elasticsearch Connector was to make it work with Elasticsearch 6.x and introduce support for ingest pipelines. Many more enhancements are planned for the future.
 
-**Configuration Help**
+## Configuration Help
 
 This page is meant to guide you through configuring the Spreadsheet to Elasticsearch Sheets Add On.
 
